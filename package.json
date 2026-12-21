@@ -1,0 +1,81 @@
+{
+  "name": "dsh-skydive",
+  "version": "0.1.0",
+  "description": "Full-duplex real-time Skydive desktop agent & voice pet plugin for DeepSeek Harness (pure-DS dual-speed execution + low-think reflector, live UIA state & progressive crop-zoom, cross-app Computer Memory, proactive zero-token screen watch, and <1ms safety brake).",
+  "type": "module",
+  "main": "lib/index.js",
+  "bin": {
+    "dsh-skydive": "./bin/dsh-skydive.js"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./engine": "./lib/engine.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "assets",
+    "bin",
+    "lib",
+    "native/SkydiveNative.cs",
+    "native/SkydiveNativeMac.swift",
+    "cordis.patch.yml",
+    "docs",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "bench": "node ./bin/dsh-skydive.js bench",
+    "doctor": "node ./bin/dsh-skydive.js doctor",
+    "build:native": "node ./bin/dsh-skydive.js build-native",
+    "install:dsh": "node ./bin/dsh-skydive.js install-dsh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anfreshman/dsh-skydive.git"
+  },
+  "homepage": "https://github.com/anfreshman/dsh-skydive#readme",
+  "bugs": {
+    "url": "https://github.com/anfreshman/dsh-skydive/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    },
+    "compatibility": {
+      "dsh": ">=0.2.0-rc.1 <1.0.0",
+      "profiles": [
+        "desktop",
+        "web",
+        "headless"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "macos",
+    "darwin",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skydive",
+    "computer-use",
+    "cua",
+    "automation",
+    "voice",
+    "desktop-pet",
+    "windows"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "peerDependencies": {},
+  "devDependencies": {}
+}
